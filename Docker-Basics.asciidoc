@@ -1,11 +1,14 @@
 ## Docker Basic Commands
-
+* pull images from DockerHub
+    ```
+    docker pull <image>:<version>
+    ```
 * create a container from the image and start the container
     ```
     docker run <image>
     
     # add name and port when creating the container
-    docker run -d --name NAME -p 8080:80 IMAGE
+    docker run -d --name <name> -p 8000:80 <image>
     ```
 * start an existing container that is not running right now
     ```
@@ -24,6 +27,8 @@
     docker rm <name|id>
     ```
 
+## Docker Images 
+Download images from [Docker Hub](https://hub.docker.com)
 
 *
     ```
