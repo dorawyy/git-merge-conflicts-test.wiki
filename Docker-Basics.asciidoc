@@ -26,19 +26,32 @@
     ```
     docker rm <name|id>
     ```
-
+* run a command inside a running container
+    ```
+    docker exec -ti <container>
+    ```
 ## Docker Images 
 Download images from [Docker Hub](https://hub.docker.com)
 
-*
-    ```
-    
-    ```
-*
-    ```
-    
-    ```
-*
-    ```
-    
-    ```
+## Change Parameters
+If you want to change any parameters used to start the container, you need to create a new container, rather than changing parameters directly
+
+Therefore, generally, we store data outside the container, and map the configuration files/data to the container.
+
+## Create your own container
+Via `Dockerfile`. Every line in `Dockerfile` corresponds to one layer of the container. One layer only changes if the line of code changes in `Dockerfile` (same code don't run repeatedly)
+
+Sample `Dockerfile`:
+```
+FROM xxx
+MAINTAINER dora93wang@gmail.com
+COPY <localFile> <containerLoc>
+```
+
+To generate your own image:
+```
+docker build -t <imageName> . 
+```
+
+## Docker-compose 
+Docker-compose can be used to define and run multi container applications. Syntax of docker-compose is similar with docker, with `docker-compose.yml` file by default
