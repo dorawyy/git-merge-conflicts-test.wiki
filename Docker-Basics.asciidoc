@@ -30,6 +30,10 @@
     ```
     docker exec -ti <container>
     ```
+* check the ports of a container
+    ```
+    docker port <name|id>
+    ```
 ## Docker Images 
 Download images from [Docker Hub](https://hub.docker.com)
 
