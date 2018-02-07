@@ -1,0 +1,39 @@
+## Docker Basic Commands
+
+* create a container from the image and start the container
+    ```
+    docker run <image>
+    
+    # add name and port when creating the container
+    docker run -d --name NAME -p 8080:80 IMAGE
+    ```
+* start an existing container that is not running right now
+    ```
+    docker start <name|id>
+    ```
+* stop a currently running container
+    ```
+    docker stop <name|id>
+    ```
+* list all currently running containers; with `-a` to include stopped containers too
+    ```
+    docker ps [-a include stopped containers]
+    ```
+* remove a container by name or id
+    ```
+    docker rm <name|id>
+    ```
+
+
+*
+    ```
+    
+    ```
+*
+    ```
+    
+    ```
+*
+    ```
+    
+    ```
